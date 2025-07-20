@@ -21,5 +21,6 @@ services:
       - db
     env_file:
       - .env.dev
+      - .env.dev.secrets
 volumes:
   postgres_data:
